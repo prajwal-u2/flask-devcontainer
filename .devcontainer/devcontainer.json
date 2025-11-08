@@ -1,0 +1,13 @@
+{
+	"name": "Flask Survey App",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": "."
+	},
+	"forwardPorts": [5000, 5432],
+	"remoteUser": "root",
+	"workspaceFolder": "/workspace",
+	"mounts": [
+		"source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
+	]
+}
